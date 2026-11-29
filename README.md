@@ -1,12 +1,12 @@
-# 瑞慈体检报告预览
+# Ruici体检报告预览
 
-用于在瑞慈报告查询页面预览当前账号下尚未公开的体检报告数据的油猴脚本。
+用于在Ruici报告查询页面预览当前账号下尚未公开的体检报告数据的油猴脚本。
 
 ## 安装
 
 1. 浏览器安装并启用 Tampermonkey（油猴）。
 2. 点击 **[安装脚本](https://raw.githubusercontent.com/InJeCTrL/RichHealthcareReportPreview/main/rich-report-preview.user.js)**，在油猴弹出的安装页面确认安装。
-3. 登录 [瑞慈报告查询](https://report-m.rich-healthcare.com/main)，刷新页面。
+3. 登录 [Ruici报告查询](https://report-m.rich-healthcare.com/main)，刷新页面。
 4. 点击标有 **“未公开 · 预览”** 的报告查看已有数据。
 
 如果安装链接只显示源码，可在油猴中创建新脚本，将源码完整粘贴进去并保存。
